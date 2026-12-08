@@ -141,7 +141,7 @@ class Uteis
      * @return Array formato ['yyymmdd', 'yyyymmdd']
      * @author Masaki K Neto, em algum dia de 2019
      */
-    public static function semestre(string|null $data_string = null)
+    public static function semestre(?string $data_string = null)
     {
         $data = $data_string ? new \DateTime($data_string) : new \DateTime('now');
 
